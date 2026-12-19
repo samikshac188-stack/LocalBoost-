@@ -1,0 +1,43 @@
+
+<section class="about section-pad" id="about">
+  <div class="about-content reveal">
+    <span class="section-tag">03 — ABOUT LOCALBOOST</span>
+
+    <h2>WE HELP LOCAL<br>
+      <span class="orange-text">BUSINESSES GROW.</span>
+    </h2>
+
+    <p>
+      LocalBoost is a digital marketing and business growth
+      agency focused on helping local businesses build a
+      powerful online presence.
+    </p>
+
+    <p>
+      We provide digital marketing, salon marketing,
+      website development, branding, lead generation
+      and AI automation solutions.
+    </p>
+
+    <p>
+      Our mission is simple: help local businesses attract
+      more customers, build stronger brands and grow
+      with the power of digital technology.
+    </p>
+
+    <a href="#contact" class="primary-btn">
+      Partner With LocalBoost ↗
+    </a>
+  </div>
+
+  <div class="about-visual reveal">
+    <div class="about-circle">
+      <div class="about-circle-inner">
+        LOCAL<br><span>BOOST</span>
+      </div>
+    </div>
+    <div class="about-stamp">
+      GROW<br>BEYOND<br>LIMITS ✳
+    </div>
+  </div>
+</section>
