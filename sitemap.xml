@@ -3,9 +3,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://samikshac188-stack.github.io/localboost-website/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://samikshac188-stack/localboost/</loc>
+  </url>
+
+  <url>
+    <loc>https://samikshac188-stack/localboost/#about</loc>
+  </url>
+
+  <url>
+    <loc>https://samikshac188-stack/localboost/#services</loc>
+  </url>
+
+  <url>
+    <loc>https://samikshac188-stack/localboost/#contact</loc>
   </url>
 
 </urlset>
