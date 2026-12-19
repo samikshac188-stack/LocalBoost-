@@ -1,199 +1,1286 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <title>LocalBoost | Digital Marketing & Business Growth Agency</title>
 
-  <meta name="theme-color" content="#080808">
+  <meta name="description" content="LocalBoost helps local businesses grow with digital marketing, premium website development, branding, lead generation and AI automation. Let's grow your business together.">
 
-  <!-- PRIMARY SEO -->
-  <title>LocalBoost | Digital Marketing & Website Development Agency</title>
-
-  <meta name="description"
-        content="LocalBoost is a growth partner for local businesses. Get digital marketing, salon marketing, premium website development, branding, lead generation and AI automation services.">
-
-  <meta name="keywords"
-        content="LocalBoost, digital marketing agency, salon marketing agency, website development, branding agency, AI automation, local business marketing, lead generation">
+  <meta name="keywords" content="LocalBoost, digital marketing agency, website development, branding, local business marketing, lead generation, AI automation">
 
   <meta name="author" content="LocalBoost">
-
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090909">
 
-  <link rel="canonical"
-        href="https://YOUR-USERNAME.github.io/localboost-website/">
-
-  <!-- OPEN GRAPH / SOCIAL SHARING -->
   <meta property="og:type" content="website">
+  <meta property="og:title" content="LocalBoost | Your Growth Partner">
+  <meta property="og:description" content="We help local businesses build brands, attract customers and grow online.">
+  <meta property="og:site_name" content="LocalBoost">
 
-  <meta property="og:title"
-        content="LocalBoost | Your Growth Partner">
-
-  <meta property="og:description"
-        content="We help local businesses grow through premium websites, digital marketing, branding and AI automation.">
-
-  <meta property="og:url"
-        content="https://YOUR-USERNAME.github.io/localboost-website/">
-
-  <meta property="og:image"
-        content="https://YOUR-USERNAME.github.io/localboost-website/og-image.jpg">
-
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta name="twitter:title"
-        content="LocalBoost | Digital Growth Agency">
-
-  <meta name="twitter:description"
-        content="Build your brand. Grow your business with LocalBoost.">
-
-  <!-- ICON -->
-  <link rel="icon" href="favicon.png" type="image/png">
-
-  <!-- PERFORMANCE -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
-
-  <!-- LOCALBUSINESS STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "LocalBoost",
-    "description": "Digital marketing, salon marketing, website development, branding and AI automation services for local businesses.",
+    "description": "Digital marketing, website development, branding, lead generation and AI automation services for local businesses.",
     "email": "samikshac188@gmail.com",
-    "telephone": "960765112",
-    "url": "https://YOUR-USERNAME.github.io/localboost-website/",
     "areaServed": "India",
     "serviceType": [
       "Digital Marketing",
-      "Salon Marketing",
       "Website Development",
-      "Brand Identity",
-      "AI Automation",
-      "Lead Generation"
+      "Branding",
+      "Lead Generation",
+      "AI Chatbots and Automation"
     ]
   }
   </script>
+
+  <style>
+    :root {
+      --orange: #ff781f;
+      --orange-light: #ff9b50;
+      --black: #080808;
+      --surface: #111111;
+      --surface2: #171717;
+      --white: #ffffff;
+      --muted: #a4a4a4;
+      --border: rgba(255,255,255,0.09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, textarea, select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1150px, 90%);
+      margin: auto;
+    }
+
+    .orange {
+      color: var(--orange);
+    }
+
+    .section {
+      padding: 105px 0;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin-bottom: 55px;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    .section-heading h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8,8,8,0.83);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+    }
+
+    .logo span {
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #c9c9c9;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    .nav-cta, .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--orange);
+      color: #111;
+      padding: 14px 23px;
+      border-radius: 7px;
+      font-weight: 800;
+      transition: .3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav-cta:hover, .btn:hover {
+      background: var(--orange-light);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(255,120,31,.2);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      color: white;
+      border: 0;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 130px 0 80px;
+      background:
+        radial-gradient(ellipse at 75% 45%, rgba(255,120,31,.12), transparent 35%),
+        radial-gradient(ellipse at 10% 90%, rgba(255,120,31,.06), transparent 30%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(45px, 7vw, 79px);
+      line-height: 1.04;
+      letter-spacing: -4px;
+      margin-bottom: 25px;
+    }
+
+    .hero-description {
+      color: #aaa;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 550px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      padding: 14px 23px;
+      border: 1px solid #444;
+      border-radius: 7px;
+      font-weight: 700;
+      transition: .3s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    .hero-note {
+      color: #777;
+      font-size: 12px;
+      margin-top: 35px;
+      letter-spacing: 1px;
+    }
+
+    /* 3D ORB */
+
+    .visual {
+      min-height: 450px;
+      display: grid;
+      place-items: center;
+      perspective: 1000px;
+      position: relative;
+    }
+
+    .orb-scene {
+      width: 330px;
+      height: 330px;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .orb {
+      position: absolute;
+      inset: 35px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 30% 25%, #ffc08a, #ff781f 30%, #a83b00 65%, #281006 100%);
+      box-shadow:
+        inset -25px -25px 45px rgba(0,0,0,.7),
+        inset 15px 15px 30px rgba(255,255,255,.3),
+        0 0 90px rgba(255,120,31,.3);
+      animation: rotateOrb 12s linear infinite;
+    }
+
+    .orb::after {
+      content: "LB";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 95px;
+      font-weight: 800;
+      color: rgba(255,255,255,.8);
+      text-shadow: 0 5px 20px rgba(0,0,0,.4);
+    }
+
+    .orbit {
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(255,140,65,.5);
+      border-radius: 50%;
+      transform: rotateX(65deg) rotateZ(20deg);
+      animation: orbitSpin 10s linear infinite;
+    }
+
+    .orbit.two {
+      transform: rotateY(65deg) rotateZ(-25deg);
+      animation-duration: 13s;
+      border-color: rgba(255,255,255,.2);
+    }
+
+    .orbit.three {
+      inset: -25px;
+      transform: rotateX(75deg) rotateZ(-40deg);
+      animation-duration: 16s;
+    }
+
+    .orb-dot {
+      position: absolute;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: white;
+      box-shadow: 0 0 20px var(--orange);
+      top: 20px;
+      left: 80px;
+    }
+
+    .floating-label {
+      position: absolute;
+      background: rgba(25,25,25,.9);
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 12px;
+      color: #ddd;
+      box-shadow: 0 15px 40px rgba(0,0,0,.4);
+    }
+
+    .label-one { top: 30px; right: 0; }
+    .label-two { bottom: 65px; left: 0; }
+    .label-three { bottom: 5px; right: 20px; }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0) rotateY(-8deg); }
+      50% { transform: translateY(-20px) rotateY(8deg); }
+    }
+
+    @keyframes rotateOrb {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes orbitSpin {
+      from { transform: rotateX(65deg) rotateZ(0deg); }
+      to { transform: rotateX(65deg) rotateZ(360deg); }
+    }
+
+    /* STATS */
+
+    .stats {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #0d0d0d;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+    }
+
+    .stat {
+      text-align: center;
+      padding: 35px 15px;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child { border: 0; }
+
+    .stat h3 {
+      color: var(--orange);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 25px;
+      margin-bottom: 7px;
+    }
+
+    .stat p {
+      color: #888;
+      font-size: 13px;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-card {
+      min-height: 380px;
+      border: 1px solid #292929;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(255,120,31,.18), transparent 50%),
+        #111;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .about-card::before {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border: 1px solid rgba(255,120,31,.4);
+      border-radius: 50%;
+      box-shadow: 0 0 70px rgba(255,120,31,.12);
+    }
+
+    .about-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 75px;
+      font-weight: 800;
+      color: var(--orange);
+      text-shadow: 0 10px 40px rgba(255,120,31,.25);
+      z-index: 1;
+    }
+
+    .about-content h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 5vw, 50px);
+      letter-spacing: -2px;
+      line-height: 1.1;
+      margin-bottom: 22px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      line-height: 1.9;
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      margin-top: 22px;
+    }
+
+    .check-list li {
+      margin: 13px 0;
+      color: #ddd;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--orange);
+      font-weight: 900;
+      margin-right: 12px;
+    }
+
+    /* SERVICES */
+
+    .services {
+      background: #0d0d0d;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 30px;
+      border-radius: 15px;
+      transition: .35s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-9px);
+      border-color: rgba(255,120,31,.55);
+      background: #17120e;
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      background: rgba(255,120,31,.12);
+      color: var(--orange);
+      border-radius: 12px;
+      font-size: 25px;
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 19px;
+      margin-bottom: 13px;
+    }
+
+    .service-card p {
+      color: #999;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* WHY US */
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: #101010;
+    }
+
+    .why-card h3 {
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    .why-card p {
+      color: #999;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .why-number {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--orange);
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    /* CTA */
+
+    .cta {
+      padding: 80px 0;
+      background:
+        radial-gradient(ellipse at 80% 50%, rgba(255,120,31,.2), transparent 45%),
+        #14100d;
+      border-top: 1px solid rgba(255,120,31,.2);
+      border-bottom: 1px solid rgba(255,120,31,.2);
+    }
+
+    .cta-inner {
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .cta h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(35px,5vw,55px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      color: #aaa;
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    /* CONTACT */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .contact-copy h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(35px,5vw,50px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+
+    .contact-copy > p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .contact-item {
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--orange);
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 7px;
+      text-transform: uppercase;
+    }
+
+    .contact-item a, .contact-item span {
+      color: #eee;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-form {
+      padding: 35px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .contact-form h3 {
+      font-size: 23px;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    .form-group label {
+      display: block;
+      color: #ddd;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px;
+      background: #0d0d0d;
+      color: white;
+      border: 1px solid #333;
+      border-radius: 7px;
+      outline: none;
+      transition: .2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      margin-top: 7px;
+    }
+
+    .form-note {
+      font-size: 11px;
+      color: #888;
+      line-height: 1.6;
+      margin-top: 13px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 40px 0;
+      background: #050505;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-inner p {
+      color: #777;
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #999;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: var(--orange);
+    }
+
+    /* ANIMATION */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .menu-btn { display: block; }
+
+      .nav-links {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #101010;
+        border-bottom: 1px solid #333;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 23px;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .hero-grid, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding-top: 140px; }
+
+      .visual { min-height: 370px; }
+
+      .orb-scene {
+        transform: scale(.85);
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .section { padding: 75px 0; }
+
+      .hero h1 { letter-spacing: -2.5px; }
+
+      .service-grid, .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .stat:last-child { border: 0; }
+
+      .contact-form { padding: 23px; }
+
+      .orb-scene {
+        transform: scale(.75);
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
 </head>
 
-<section class="contact-section section-pad" id="contact">
+<body>
 
-  <div class="contact-heading reveal">
-    <span class="section-tag">05 — GET IN TOUCH</span>
+  <!-- NAVIGATION -->
 
-    <h2>LET'S GROW<br>
-      <span class="orange-text">YOUR BUSINESS.</span>
-    </h2>
+  <header>
+    <nav class="container">
+      <a href="#home" class="logo">Local<span>Boost.</span></a>
 
-    <p>
-      Have a business that deserves more attention?
-      Let's build your digital presence and turn your
-      business into a powerful brand.
-    </p>
-  </div>
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false">☰</button>
 
-  <div class="contact-layout">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact" class="nav-cta">Let's Talk ↗</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <div class="contact-info reveal">
+  <!-- HERO -->
 
-      <div class="contact-item">
-        <span class="contact-icon">✉</span>
-        <div>
-          <small>EMAIL US</small>
-          <a href="mailto:samikshac188@gmail.com">
-            samikshac188@gmail.com
-          </a>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="reveal">
+          <span class="eyebrow">Your Local Business Growth Partner</span>
+
+          <h1>
+            Don't Just Run a Business.<br>
+            <span class="orange">Build a Brand.</span>
+          </h1>
+
+          <p class="hero-description">
+            We help local businesses stand out, attract more customers
+            and grow online with smart digital marketing, powerful websites
+            and creative brand strategies.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Grow My Business ↗</a>
+            <a href="#services" class="btn-outline">Explore Services</a>
+          </div>
+
+          <p class="hero-note">
+            STRATEGY · CREATIVITY · TECHNOLOGY · GROWTH
+          </p>
+        </div>
+
+        <div class="visual reveal">
+          <div class="orb-scene">
+            <div class="orbit"><span class="orb-dot"></span></div>
+            <div class="orbit two"></div>
+            <div class="orbit three"></div>
+            <div class="orb"></div>
+          </div>
+
+          <div class="floating-label label-one">✦ Digital Growth</div>
+          <div class="floating-label label-two">↗ Brand Strategy</div>
+          <div class="floating-label label-three">● Smart Marketing</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STATS -->
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat">
+          <h3>Strategy First</h3>
+          <p>Every business needs a clear direction</p>
+        </div>
+
+        <div class="stat">
+          <h3>Creative Thinking</h3>
+          <p>Stand out in a competitive market</p>
+        </div>
+
+        <div class="stat">
+          <h3>Growth Focused</h3>
+          <p>Build for long-term business growth</p>
         </div>
       </div>
+    </section>
 
-      <div class="contact-item">
-        <span class="contact-icon">☎</span>
-        <div>
-          <small>CALL US</small>
-          <a href="tel:960765112">960765112</a>
+    <!-- ABOUT -->
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-card reveal">
+          <div class="about-logo">LB.</div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">About LocalBoost</span>
+
+          <h2>We Don't Just Market. <span class="orange">We Build Growth.</span></h2>
+
+          <p>
+            LocalBoost is a digital marketing and business growth agency
+            focused on helping local businesses build a powerful online
+            presence and become memorable brands.
+          </p>
+
+          <p>
+            We understand that running a business is not easy. From
+            attracting customers to building trust, business owners
+            have a lot to manage. That's where we come in.
+          </p>
+
+          <ul class="check-list">
+            <li>Creative and strategic marketing</li>
+            <li>Professional website experiences</li>
+            <li>Brand-focused communication</li>
+            <li>Technology-powered business solutions</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="section services" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">What We Do</span>
+          <h2>Everything Your Business Needs to <span class="orange">Grow.</span></h2>
+          <p>
+            Smart digital solutions designed to help local businesses
+            attract attention, earn trust and generate opportunities.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card reveal">
+            <div class="service-icon">◉</div>
+            <h3>Digital Marketing</h3>
+            <p>
+              Build your online presence with creative campaigns,
+              social media strategy and consistent communication.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⌘</div>
+            <h3>Website Development</h3>
+            <p>
+              Professional, responsive and user-friendly websites
+              that present your business with confidence.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">✦</div>
+            <h3>Branding & Identity</h3>
+            <p>
+              Create a memorable business identity with visual
+              direction, messaging and brand consistency.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">↗</div>
+            <h3>Lead Generation</h3>
+            <p>
+              Build strategies to reach potential customers and
+              turn business interest into enquiries.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">◎</div>
+            <h3>AI Chatbots</h3>
+            <p>
+              Make customer communication easier with AI-powered
+              chatbots and automated responses.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⚙</div>
+            <h3>Business Automation</h3>
+            <p>
+              Simplify repetitive tasks and improve customer
+              experiences with smart automation workflows.
+            </p>
+          </article>
+
         </div>
       </div>
+    </section>
 
-      <div class="contact-item">
-        <span class="contact-icon">↗</span>
-        <div>
-          <small>OUR PROMISE</small>
-          <strong>Your Growth Is Our Priority.</strong>
+    <!-- WHY CHOOSE US -->
+
+    <section class="section" id="why-us">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">Why LocalBoost?</span>
+          <h2>More Than an Agency. <span class="orange">Your Growth Partner.</span></h2>
+          <p>
+            We believe local businesses deserve smart strategies,
+            clear communication and solutions built around their goals.
+          </p>
+        </div>
+
+        <div class="why-grid">
+
+          <article class="why-card reveal">
+            <div class="why-number">01</div>
+            <h3>We Understand Local Businesses</h3>
+            <p>
+              Our approach focuses on real business needs,
+              customer relationships and local market opportunities.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-number">02</div>
+            <h3>Solutions, Not Just Services</h3>
+            <p>
+              We connect marketing, branding, websites and technology
+              to create a more complete business growth strategy.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-number">03</div>
+            <h3>Creative and Modern Thinking</h3>
+            <p>
+              We combine creative ideas with modern digital tools
+              to help your business stand out.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-number">04</div>
+            <h3>Focused on Your Goals</h3>
+            <p>
+              We aim to understand your objectives and build
+              a strategy around what matters to your business.
+            </p>
+          </article>
+
         </div>
       </div>
+    </section>
 
-      <div class="contact-social">
-        <span>LOCALBOOST®</span>
-        <p>Your Growth Partner for Local Businesses.</p>
+    <!-- CTA -->
+
+    <section class="cta">
+      <div class="container cta-inner reveal">
+        <span class="eyebrow">Your Next Chapter Starts Here</span>
+
+        <h2>
+          Your Business Has Potential.<br>
+          Let's <span class="orange">Unlock It.</span>
+        </h2>
+
+        <p>
+          Stop letting your business get lost in the crowd.
+          Let's build a stronger online presence and create
+          a brand customers remember.
+        </p>
+
+        <a href="#contact" class="btn">Start Your Growth Journey ↗</a>
       </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Get In Touch</span>
+
+          <h2>Let's Talk About Your <span class="orange">Growth.</span></h2>
+
+          <p>
+            Have a business idea, need a website or want to grow
+            your brand? Tell us what you're looking for.
+            We'd love to hear from you.
+          </p>
+
+          <div class="contact-item">
+            <strong>Email Us</strong>
+            <a href="mailto:samikshac188@gmail.com">
+              samikshac188@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <span>Contact number: Please confirm your 10-digit number.</span>
+          </div>
+
+          <div class="contact-item">
+            <strong>Our Focus</strong>
+            <span>Helping local businesses grow across India.</span>
+          </div>
+
+        </div>
+
+        <form class="contact-form reveal"
+          action="https://formsubmit.co/samikshac188@gmail.com"
+          method="POST">
+
+          <h3>Send Us an Enquiry</h3>
+
+          <input type="hidden" name="_subject"
+            value="New LocalBoost Website Enquiry">
+
+          <input type="hidden" name="_captcha" value="true">
+
+          <input type="hidden" name="_template" value="table">
+
+          <div class="form-group">
+            <label for="customer-name">Your Name *</label>
+            <input id="customer-name" type="text"
+              name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="business-name">Business Name *</label>
+            <input id="business-name" type="text"
+              name="business" placeholder="Enter business name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address *</label>
+            <input id="customer-email" type="email"
+              name="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Phone Number</label>
+            <input id="customer-phone" type="tel"
+              name="phone" placeholder="Your contact number">
+          </div>
+
+          <div class="form-group">
+            <label for="service">Select a Service *</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Digital Marketing</option>
+              <option>Website Development</option>
+              <option>Branding & Identity</option>
+              <option>Lead Generation</option>
+              <option>AI Chatbots</option>
+              <option>Business Automation</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="project-message">Tell Us About Your Project *</label>
+            <textarea id="project-message" name="message"
+              placeholder="What are your business goals?"
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn">
+            Send My Enquiry ↗
+          </button>
+
+          <p class="form-note">
+            By submitting this form, you agree to be contacted
+            regarding your enquiry. Please don't include passwords
+            or sensitive personal information.
+          </p>
+
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container footer-inner">
+
+      <div>
+        <a href="#home" class="logo">Local<span>Boost.</span></a>
+        <p style="margin-top:10px">
+          Your Growth Partner for Local Businesses.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:samikshac188@gmail.com">Email</a>
+      </div>
+
+      <p>© <span id="year"></span> LocalBoost. All rights reserved.</p>
 
     </div>
+  </footer>
 
-    <form class="contact-form reveal"
-          id="contactForm">
+  <script>
+    // MOBILE NAVIGATION
 
-      <h3>Tell Us About Your Business.</h3>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
 
-      <label for="name">Your Name</label>
-      <input id="name" name="name"
-             type="text"
-             placeholder="Enter your name"
-             required>
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
 
-      <label for="business">Business Name</label>
-      <input id="business" name="business"
-             type="text"
-             placeholder="Your business name"
-             required>
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
 
-      <label for="email">Email Address</label>
-      <input id="email" name="email"
-             type="email"
-             placeholder="your@email.com"
-             required>
+    // SCROLL REVEAL ANIMATION
 
-      <label for="service">What Service Do You Need?</label>
-      <select id="service" name="service" required>
-        <option value="">Select a service</option>
-        <option>Digital Marketing</option>
-        <option>Salon Marketing</option>
-        <option>Website Development</option>
-        <option>Branding & Identity</option>
-        <option>AI Chatbot & Automation</option>
-        <option>Lead Generation</option>
-        <option>Other</option>
-      </select>
+    const revealElements = document.querySelectorAll(".reveal");
 
-      <label for="message">Tell Us About Your Project</label>
-      <textarea id="message" name="message"
-                rows="4"
-                placeholder="How can LocalBoost help your business?"
-                required></textarea>
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
 
-      <button type="submit" class="primary-btn">
-        Send Inquiry ↗
-      </button>
+      revealElements.forEach(element => observer.observe(element));
+    } else {
+      revealElements.forEach(element => {
+        element.classList.add("visible");
+      });
+    }
 
-      <p class="form-note">
-        Your inquiry will open in your email application.
-      </p>
+    // FOOTER YEAR
 
-    </form>
-  </div>
-</section>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
 
- 
+</body>
+</html>
 
-
-
-
- 
-
-
-
-  
