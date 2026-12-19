@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://samikshac188-stack.github.io/localboost-website/sitemap.xml
+Sitemap: https://samikshac188-stack/localboost/sitemap.xml
